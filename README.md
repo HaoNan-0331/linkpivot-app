@@ -119,7 +119,7 @@ Download `Setup.<version>.exe` from [Releases](../../releases) (NSIS installer, 
 
 ## 📖 使用手册
 
-面向使用者的 **14 章中文手册**随本仓库同步分发：
+面向使用者的 **15 章中文手册**随本仓库同步分发：
 
 - 在线阅读：[docs/manual/README.md](docs/manual/README.md)（目录索引：产品概述 / 安装登录 / 界面总览 / 拓扑 / 设备 / IP 管理 / AI 助手 / 知识库 / 日志审计 / 设置 / 远程终端 / 升级 / 速查表 / 术语表）
 - 整本下载：[灵枢（LinkPivot）用户手册.docx](docs/manual/灵枢（LinkPivot）用户手册.docx)

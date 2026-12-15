@@ -1,5 +1,5 @@
 <!-- generated-by: gsd-doc-writer -->
-# 第 8 章 知识库
+# 第 9 章 知识库
 
 ## 功能概述
 
